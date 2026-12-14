@@ -60,7 +60,7 @@
   },
   "devDependencies": {
     "gatsby-plugin-pnpm": "1.2.10",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "semver": "7.8.6"
   },
   "packageManager": "pnpm@12.15.0",
